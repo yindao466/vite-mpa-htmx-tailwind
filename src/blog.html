@@ -1,0 +1,7 @@
+<%- include('components/head.html') %>
+<h1 class="text-3xl font-bold underline text-blue-600">BLOG</h1>
+<ul id="resp"></ul>
+<div>
+    <button type="button" class="border px-1.5 py-0.5 bg-blue-500 text-white" hx-get="/post-data" hx-target='#resp'>GET</button>
+</div>
+<%- include('components/foot.html') %>

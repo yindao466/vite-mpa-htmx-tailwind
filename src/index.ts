@@ -1,0 +1,1 @@
+document.getElementById('hi')!.innerText = 'Hello, 世界'

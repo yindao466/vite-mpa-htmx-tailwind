@@ -1,0 +1,22 @@
+{
+  "name": "codespaces-blank",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview --port 5173",
+    "tailwind:watch": "npx @tailwindcss/cli  -i ./src/style.css -o ./src/assets/style.css --watch"
+  },
+  "devDependencies": {
+    "typescript": "~6.0.2",
+    "vite": "^8.0.12",
+    "vite-plugin-ejs": "^1.7.0"
+  },
+  "dependencies": {
+    "@tailwindcss/vite": "^4.3.0",
+    "htmx.org": "2.0.10",
+    "tailwindcss": "^4.3.0"
+  }
+}
